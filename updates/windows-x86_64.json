@@ -1,11 +1,11 @@
 {
-  "platforms": {
-    "windows-x86_64": {
-      "url": "https://github.com/DEYLL2345/phantom-app/releases/download/v1.3.0/Phantom-Setup-1.3.0.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMU9WakpGckozRGlBcXN5MVcrd2dXMWcxUnlCU011TE0vK1Qra05oNDdFVml2ZVptSTZUUENFWnRRYjZFVTlPQ2NrOTQ5ZVJNTXgxeU52MkQrQlE1aVovWmtZa3hXZkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDY2MzgyCWZpbGU6UGhhbnRvbS1TZXR1cC0xLjMuMC5leGUJdmVyc2lvbjoxLjMuMApqWDlKUmxzbU5QeHRvUjZTNVAzNjVhdHNnMW0wUzZxK2VkWE5nUjVWY3NVa1BTUTNVU2VBcW9wN2xJVmI5MEc2TGUvNFlmMXIvUytSeVZocWpwWWVEQT09Cg=="
-    }
-  },
-  "pub_date": "2026-12-12T09:06:23Z",
-  "version": "1.3.0",
-  "notes": "Phantom App 1.3.0: Bedrock version history and profile selection; 157 stable and 354 preview changelog entries; historical download support not yet available"
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "url":  "https://github.com/DEYLL2345/phantom-app/releases/download/v1.3.1/Phantom-Setup-1.3.1.exe",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMU9WakpGckozRGlRUG5zT21SM1hiczBDcXlIdkxRMmpVSUN4Z09uSFdPMGlVdVp6S2JJNEJLMWxidjlGWldkQTVudDlHbjR0ZnRvRWlKeThyU1orK09UWEIxeHlobWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDgzMTMwCWZpbGU6UGhhbnRvbS1TZXR1cC0xLjMuMS5leGUJdmVyc2lvbjoxLjMuMQpPWGtBbWJsK3VEek9BRDBCOUQ3eVNpeTExcFNkUldOYkxvRkN5L2RVMHhVeU5JOTRuMDJSR29qYmNqWURVb0xtODNWUmMzN2V2NWZITE1TUDBMcXVCUT09Cg=="
+                                         }
+                  },
+    "pub_date":  "2026-12-12T13:45:30Z",
+    "version":  "1.3.1",
+    "notes":  "Phantom App 1.3.1: Bedrock settings and catalog installation improvements; download progress, SHA-256 and archive checks; historical downloads unavailable"
 }
