@@ -1,11 +1,11 @@
 {
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/DEYLL2345/phantom-app/releases/download/v1.2.6/Phantom-Setup-1.2.6.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMU9WakpGckozRGszZmZ3VitsT1h3T3IxVWNVYnRGUlpEeVRNb3JmZXdQa1V2VjFVSklWdmVBMzV3bGwrUzJrL0JESzJGclhBRjFzMUlmdytmd2RBWEozajY2T3d2T0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDI5OTU5CWZpbGU6UGhhbnRvbS1TZXR1cC0xLjIuNi5leGUJdmVyc2lvbjoxLjIuNgo4YkRtVHBRNDFMNVVMcFdqVWx1Rk9yUmt4RzY0WmpiUE8zVmc1YkNXNFJFSFM3NElpRTdlV1dOUmlHQ0g5MnAxUW5IN3lGNmxkUVFIOUlmcUY5M0ZEUT09Cg=="
+      "url": "https://github.com/DEYLL2345/phantom-app/releases/download/v1.3.0/Phantom-Setup-1.3.0.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMU9WakpGckozRGlBcXN5MVcrd2dXMWcxUnlCU011TE0vK1Qra05oNDdFVml2ZVptSTZUUENFWnRRYjZFVTlPQ2NrOTQ5ZVJNTXgxeU52MkQrQlE1aVovWmtZa3hXZkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDY2MzgyCWZpbGU6UGhhbnRvbS1TZXR1cC0xLjMuMC5leGUJdmVyc2lvbjoxLjMuMApqWDlKUmxzbU5QeHRvUjZTNVAzNjVhdHNnMW0wUzZxK2VkWE5nUjVWY3NVa1BTUTNVU2VBcW9wN2xJVmI5MEc2TGUvNFlmMXIvUytSeVZocWpwWWVEQT09Cg=="
     }
   },
-  "pub_date": "2026-12-11T22:59:19Z",
-  "version": "1.2.6",
-  "notes": "Phantom App: startup stability, unified Java and Bedrock creation, manual update installation"
+  "pub_date": "2026-12-12T09:06:23Z",
+  "version": "1.3.0",
+  "notes": "Phantom App 1.3.0: Bedrock version history and profile selection; 157 stable and 354 preview changelog entries; historical download support not yet available"
 }
