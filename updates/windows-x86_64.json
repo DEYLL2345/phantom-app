@@ -1,11 +1,11 @@
 {
     "platforms":  {
                       "windows-x86_64":  {
-                                             "url":  "https://github.com/DEYLL2345/phantom-app/releases/download/v1.3.1/Phantom-Setup-1.3.1.exe",
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMU9WakpGckozRGlRUG5zT21SM1hiczBDcXlIdkxRMmpVSUN4Z09uSFdPMGlVdVp6S2JJNEJLMWxidjlGWldkQTVudDlHbjR0ZnRvRWlKeThyU1orK09UWEIxeHlobWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDgzMTMwCWZpbGU6UGhhbnRvbS1TZXR1cC0xLjMuMS5leGUJdmVyc2lvbjoxLjMuMQpPWGtBbWJsK3VEek9BRDBCOUQ3eVNpeTExcFNkUldOYkxvRkN5L2RVMHhVeU5JOTRuMDJSR29qYmNqWURVb0xtODNWUmMzN2V2NWZITE1TUDBMcXVCUT09Cg=="
+                                             "url":  "https://github.com/DEYLL2345/phantom-app/releases/download/v1.3.2/Phantom-Setup-1.3.2.exe",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMU9WakpGckozRHZuWXpMUFlIVW5aUE1yZzZ5NmxKWVZUcUhMRk81cXljY3N0YjZQMXVkRWV4TWFWVXRFZWZqMkZqT2czanp3eHQ2aGRMcURzQlpIeExiUHFYRWFtQVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTY4ODc0CWZpbGU6UGhhbnRvbS1TZXR1cC0xLjMuMi5leGUJdmVyc2lvbjoxLjMuMgpkTngzeXpJcncyV3VPbkFIREJhOVp5UWdMQ0ZZa3hDNFF0K0xSQUtvSXFMbStaUmh4ZVBVWXRiWjVQSEI3ZlJaUmJTTWo4Z3VFWWZxVkVaWWFHTWJDQT09Cg=="
                                          }
                   },
-    "pub_date":  "2026-12-12T13:45:30Z",
-    "version":  "1.3.1",
-    "notes":  "Phantom App 1.3.1: Bedrock settings and catalog installation improvements; download progress, SHA-256 and archive checks; historical downloads unavailable"
+    "pub_date":  "2026-12-13T13:34:34Z",
+    "version":  "1.3.2",
+    "notes":  "Phantom App 1.3.2: Synchronize the equipped launcher skin to an existing imported Bedrock PNG slot; same arm model required"
 }
