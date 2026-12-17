@@ -1,11 +1,11 @@
 {
-    "platforms":  {
-                      "windows-x86_64":  {
-                                             "url":  "https://github.com/DEYLL2345/phantom-app/releases/download/v1.3.2/Phantom-Setup-1.3.2.exe",
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMU9WakpGckozRHZuWXpMUFlIVW5aUE1yZzZ5NmxKWVZUcUhMRk81cXljY3N0YjZQMXVkRWV4TWFWVXRFZWZqMkZqT2czanp3eHQ2aGRMcURzQlpIeExiUHFYRWFtQVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTY4ODc0CWZpbGU6UGhhbnRvbS1TZXR1cC0xLjMuMi5leGUJdmVyc2lvbjoxLjMuMgpkTngzeXpJcncyV3VPbkFIREJhOVp5UWdMQ0ZZa3hDNFF0K0xSQUtvSXFMbStaUmh4ZVBVWXRiWjVQSEI3ZlJaUmJTTWo4Z3VFWWZxVkVaWWFHTWJDQT09Cg=="
-                                         }
-                  },
-    "pub_date":  "2026-12-13T13:34:34Z",
-    "version":  "1.3.2",
-    "notes":  "Phantom App 1.3.2: Synchronize the equipped launcher skin to an existing imported Bedrock PNG slot; same arm model required"
+  "pub_date": "2026-12-17T12:39:58Z",
+  "notes": "Исправлен запуск Phantom Assistant. Добавлен локальный подбор аддонов для Bedrock.",
+  "version": "1.3.4",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMU9WakpGckozRG9CTzgyK2ZabDVVNWE1RGlkY3RPcXphWTh1WEVFeHgydEh2bG9nRCtIdFUvNGZwUm5SeDVnMkxqZ3ozMDhFeTZreVJtVTJRVXZiKzhtb1d5QUhRb1EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTExMTk4CWZpbGU6UGhhbnRvbS1TZXR1cC0xLjMuNC5leGUJdmVyc2lvbjoxLjMuNApMbTlTeit6SE9xUlI0T3dvajVKNGlrYWloTnNIL1NjUXRmQ1YzK2xYdXZYeTFTdjVEbTJkYWdtM2FFUGRLRzVEeC9oT0YxRmJuODBKMzRvYjIzS3dEdz09Cg==",
+      "url": "https://github.com/DEYLL2345/phantom-app/releases/download/v1.3.4/Phantom-Setup-1.3.4.exe"
+    }
+  }
 }

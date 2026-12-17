@@ -4,9 +4,8 @@ Minecraft Java & Bedrock launcher with modpack and content management.
 
 ## Windows downloads
 
-- [Verified working Windows installer (1.2.6)](https://github.com/DEYLL2345/phantom-app/releases/tag/v1.2.6)
+- [Windows installer (1.3.4)](https://github.com/DEYLL2345/phantom-app/releases/tag/v1.3.4)
 
-**Release notice:** Version 1.2.7 has a confirmed Windows startup crash on the test PC and should not be installed until a corrected build is available. The primary update feed is held at 1.2.6.
 - [All releases](https://github.com/DEYLL2345/phantom-app/releases)
 - [Update manifest](https://raw.githubusercontent.com/DEYLL2345/phantom-app/main/updates/windows-x86_64.json)
 
