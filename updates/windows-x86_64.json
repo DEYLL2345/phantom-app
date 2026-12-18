@@ -1,11 +1,11 @@
 {
-  "pub_date": "2026-12-17T12:39:58Z",
-  "notes": "Исправлен запуск Phantom Assistant. Добавлен локальный подбор аддонов для Bedrock.",
-  "version": "1.3.4",
-  "platforms": {
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMU9WakpGckozRG9CTzgyK2ZabDVVNWE1RGlkY3RPcXphWTh1WEVFeHgydEh2bG9nRCtIdFUvNGZwUm5SeDVnMkxqZ3ozMDhFeTZreVJtVTJRVXZiKzhtb1d5QUhRb1EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTExMTk4CWZpbGU6UGhhbnRvbS1TZXR1cC0xLjMuNC5leGUJdmVyc2lvbjoxLjMuNApMbTlTeit6SE9xUlI0T3dvajVKNGlrYWloTnNIL1NjUXRmQ1YzK2xYdXZYeTFTdjVEbTJkYWdtM2FFUGRLRzVEeC9oT0YxRmJuODBKMzRvYjIzS3dEdz09Cg==",
-      "url": "https://github.com/DEYLL2345/phantom-app/releases/download/v1.3.4/Phantom-Setup-1.3.4.exe"
-    }
-  }
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "url":  "https://github.com/DEYLL2345/phantom-app/releases/download/v1.3.5/Phantom-Setup-1.3.5.exe",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMU9WakpGckozRHMrU3NCcU1QeGNWd3l4UmtYMTZsN0RMdmtuMldrdlZWclhwQ0tOSTFsaFVHS2RZTEtTZDFDaFNMc1FleUFzdnNPSXFmTk0vOFA4Qy9wbTF0UGJxNlFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTYzNjQ4CWZpbGU6UGhhbnRvbS1TZXR1cC0xLjMuNS5leGUJdmVyc2lvbjoxLjMuNQpWa2VQem5ZV3U4dWhkdnVtdmw2dXRkOFU1Y3pINW1rRklRVlFidy9VVlIvWUlvWklrVElXWDUxbit3OEhDUk9mMW5SQ3h0Y0tEM0U0Y21DSFJ2ZWhEUT09Cg=="
+                                         }
+                  },
+    "pub_date":  "2026-12-18T03:15:09Z",
+    "version":  "1.3.5",
+    "notes":  "Phantom App 1.3.5"
 }
