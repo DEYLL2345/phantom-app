@@ -1,11 +1,11 @@
 {
-    "version":  "1.3.10",
-    "notes":  "Revised Glass edge optics, the separate Sigil Chrome theme, and portable Windows profile startup.",
-    "pub_date":  "2026-12-22T14:39:43Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "url":  "https://github.com/DEYLL2345/phantom-app/releases/download/v1.3.10/Phantom-Setup-1.3.10.exe",
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMU9WakpGckozRG9hQXdmMlhNekhUaUxyQlo3RmJBalhIRHdFaDRsSjhhV1QvaGZjVXdESUJQNjU2bFp6Znk4S3lybTBBandzVklvb253ZjRSRlkwTGpWSFJ1VENVY2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTUwMzgwCWZpbGU6UGhhbnRvbS1TZXR1cC0xLjMuMTAuZXhlCXZlcnNpb246MS4zLjEwCmdYeVdqZGhNa01zYXp0YzFFQnRhTFRjU1drL1FYV2krTjJDVmgyeHRCL0UwSGNCM3pEbDdGZXFqVDFidzFOVjBXZk5IL2VhZlY0Z1RVMld0VHV3V0NnPT0K"
+                                             "url":  "https://github.com/DEYLL2345/phantom-app/releases/download/v1.3.11/Phantom-Setup-1.3.11.exe",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMU9WakpGckozRHVzc0ppK0Y3Z2ZIK0xZMGxCdzhrWnBjRTlqTk1BNEdjdHBUalFyY0drR1R6dnVwUlJIU1cyTWN1V0hQVjUyMk1PQTQ1eE5Zd3pnVlRqMk8vWGZneXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDc5NTQ2CWZpbGU6UGhhbnRvbS1TZXR1cC0xLjMuMTEuZXhlCXZlcnNpb246MS4zLjExCnBnWXo0RjBPSkUyeDBpZEJmd0RyNnFjV29Gb1lXaEh4SkVWd0M0Y01KZDdZM3BSYUlYTXkzNTVJK2tmK1lGQnV2NEhtejZObU5Gd1k1UGZqUVRPZUNBPT0K"
                                          }
-                  }
+                  },
+    "pub_date":  "2026-12-24T02:32:26Z",
+    "version":  "1.3.11",
+    "notes":  "20 new appearance layouts and animated navigation; existing themes are preserved."
 }
