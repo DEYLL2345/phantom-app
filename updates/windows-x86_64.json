@@ -1,11 +1,11 @@
 {
+    "version":  "1.3.12",
+    "pub_date":  "2026-12-24T07:05:48Z",
+    "notes":  "Phantom App 1.3.12 for Windows: layout customization and accessibility updates; modpack assistant improvements and safer dependency checks.",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "url":  "https://github.com/DEYLL2345/phantom-app/releases/download/v1.3.11/Phantom-Setup-1.3.11.exe",
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMU9WakpGckozRHVzc0ppK0Y3Z2ZIK0xZMGxCdzhrWnBjRTlqTk1BNEdjdHBUalFyY0drR1R6dnVwUlJIU1cyTWN1V0hQVjUyMk1PQTQ1eE5Zd3pnVlRqMk8vWGZneXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDc5NTQ2CWZpbGU6UGhhbnRvbS1TZXR1cC0xLjMuMTEuZXhlCXZlcnNpb246MS4zLjExCnBnWXo0RjBPSkUyeDBpZEJmd0RyNnFjV29Gb1lXaEh4SkVWd0M0Y01KZDdZM3BSYUlYTXkzNTVJK2tmK1lGQnV2NEhtejZObU5Gd1k1UGZqUVRPZUNBPT0K"
+                                             "url":  "https://github.com/DEYLL2345/phantom-app/releases/download/v1.3.12/Phantom-Setup-1.3.12.exe",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSMU9WakpGckozRHZQQmVhbm5wNkxLbkpKL3RvZWFUNnhlZTFMSGR5T1BRQkUxbDAyRkZnNEFycEVVQ2E4V0t4alRaMExtdHBiMm5HRGRxVS9DRmlCKzFYZTBBNzlKRndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDk1OTQ4CWZpbGU6UGhhbnRvbS1TZXR1cC0xLjMuMTIuZXhlCXZlcnNpb246MS4zLjEyCmxZUElZdk14ckJ2aTZxK0E0UmlzSmhHTUxqMlFGWXk3TlNCQTMxbi9rWE45eEYxc1JDNm11ZUpueitXbjFhdjIxREF2d3U1V0JtY1hETTdiVUVha0JBPT0K"
                                          }
-                  },
-    "pub_date":  "2026-12-24T02:32:26Z",
-    "version":  "1.3.11",
-    "notes":  "20 new appearance layouts and animated navigation; existing themes are preserved."
+                  }
 }
